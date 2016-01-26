@@ -1,0 +1,1 @@
+Information about some specifics, linking to the use case [[Usecases#name-c]].
