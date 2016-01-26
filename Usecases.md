@@ -1,5 +1,5 @@
 # Meta
-This document serves a as a test for use-case tracability, the page sourcecode is located in the repository git@github.com:user/EFAppBackend.wiki.git. Usecases#usecase-name is a unique identifieer and invariant of position, automatically maintained and cross-linked by wiki-links.
+This document serves a as a test for use-case tracability, the page sourcecode is located in the repository git@github.com:user/EFAppBackend.wiki.git. Usecases#usecase-name is a unique identifier and invariant of position, automatically maintained and cross-linked by wiki-links.
 
 # Document
 ## Name A
