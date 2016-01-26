@@ -12,7 +12,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam.
 
 ## Name D
-Crossreference to [[Usecases#name-a]] ...
+Crossreference to [[Usecases#name-a]].
 
 ## Name E
-Crossreference to [[Usecases#name-c]] ...
+Crossreference to [[Usecases#name-c]].
