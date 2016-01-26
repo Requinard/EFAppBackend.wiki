@@ -11,6 +11,9 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 # The other thing
 
 ## Name D
-Crossreference to [[Usecases#Name-A]]
+Crossreference to [[Usecases#name-a]] ...
+
+## Name E
+Crossreference to [[Usecases#namec]] ...
 
 (This document serves a as a test for use-case tracability, the page sourcecode is located in the repository git@github.com:user/EFAppBackend.wiki.git.)
